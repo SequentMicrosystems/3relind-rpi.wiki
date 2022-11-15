@@ -1,4 +1,5 @@
 # GENERAL DESCRIPTION
+
 ![](https://github.com/SequentMicrosystems/3relind-rpi/blob/main/res/3-rel1.jpg)
 
 The 3-RELAYS card is an expansion card for Raspberry Pi. The card is compatible with all Raspberry Pi
@@ -15,6 +16,7 @@ The 3-Relay card can be controlled from any standard PLC, without a Raspberry Pi
 MODBUS protocol.
 
 # FEATURES
+
 * Three Heavy Duty RELAYS with status LEDs and NO contacts
 * Pluggable Connectors, 26-16 AWG wires for 12V power and RS485
 * Daisy-changeable to 32 cards through RS485 port
@@ -35,6 +37,7 @@ for the user.
 Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port.
 
 # WHAT IS IN YOUR KIT
+
 1. 3-RELAYS Card for Raspberry Pi
 
 ![3rel_top](https://user-images.githubusercontent.com/16224602/202043809-975293e1-6fa8-4113-b1ab-9404857e0209.jpg)
@@ -76,6 +79,7 @@ pushbutton you need to write a shell script to accomplish the desired function.
 The relays have NO contacts brought out to the terminal block.
 
 # DIP SWITCH SETTINGS
+
 A DIP switch is installed on the back of the card.
 
 ![3rel_dip_sw](https://user-images.githubusercontent.com/16224602/202046369-6fe45b4e-ac7e-4203-993a-02bd4a75b190.jpg)
@@ -87,8 +91,78 @@ you want to control the card from a PLC using the MODBUS standard.
 The right-most position installs a 120 ohms terminator resistor on the RS485 port. Turn this switch ON
 (up) on the last card in the RS485 chain.
 
+# THREE-PHASE 25KW HEATER WIRING
+
+A single 3-RELAYS card can be used to control a three-phase 25KW heater, either from a Raspberry Pi or
+from a PLC using the MODBUS protocol.
 
 
 
+# THREE-PHASE 25KW MOTOR WIRING
+Usually a high power motor has two separate circuits: the main power and the soft start. The soft start
+circuit is required to prevent the initial in-rush of current. This can be accomplished with two 3-RELAYS
+cards, as shown in the following diagram:
 
 
+# RS485 DAISY-CHAIN WIRING
+
+Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port and can control close to 1MW of
+power. This is enough to power 1,000 residential homes in America, probably more in the rest of the
+world.
+
+# POWER REQUIREMENTS
+
+The 3-RELAYS card requires an external +12V/1A power supply. An on-board 12V to 5V controller
+provides up to 2A of power for the Raspberry Pi. No other power supply is needed.
+The relay coils are powered at +12V
+Raspberry Pi current consumption: 250 mA @ +5V (could be as high as 2A)
+3-RELAYS Card current consumption: 10 mA @ +12V (all relays OFF)
+250 mA @ +12V (all relays ON)
+The connector which powers the 3-RELAYS card can supply up to 4A and is protected by a 1.1A
+resettable fuse. If multiple cards are daisy-chained and powered by the same 12V supply, make sure the
+power supply can provide enough current for all the cards.
+
+# MECHANICAL SPECIFICATIONS
+
+![3rel_mechanical](https://user-images.githubusercontent.com/16224602/202047528-ec32ee8b-4be8-4c26-85f1-8ac21e0b7e50.jpg)
+
+The 3-RELAYS card is compatible with any card manufactured by Sequent Microsystems and can be
+mounted on top of any other card. If multiple cards are stacked, the 3-RELAY card has to be the last one
+on the stack.
+
+# SOFTWARE SETUP
+The 3-Relay board occupies the I2C addresses 0x60
+1. Have your Raspberry Pi ready with the latest OS.
+2. Enable I2C communication:
+```bash
+~$ sudo raspi-config
+```
+  
+![Enable_I2C_1](https://user-images.githubusercontent.com/16224602/202049261-d6db4076-4b30-4e27-a605-128bb7a7690d.jpg)
+
+* Select Interface Options
+
+![Enable_I2C_2](https://user-images.githubusercontent.com/16224602/202049334-0aea2842-d289-4f45-8695-87be3d4eed38.jpg)
+
+* Select I2C
+
+![Enable_I2C_3](https://user-images.githubusercontent.com/16224602/202049426-2bdd4e19-1fe0-4a84-a074-da0f5300d874.jpg)
+
+* Select Yes
+
+3. Install the 3relind software from github.com:
+```bash
+~$ git clone https://github.com/SequentMicrosystems/3relind-rpi.git
+~$ cd /home/pi/3relind-rpi
+~/3relind-rpi$ sudo make install
+~/3relind-rpi$ 3relind
+```
+The program will respond with a list of available commands.
+Type ```3relind -h``` for online help.
+
+After installing the software, you can update it to the latest version with the commands:
+```bash
+~$ cd /home/pi/3relind-rpi
+~/3relind-rpi$ git pull
+~/3relind-rpi$ sudo make install
+```
