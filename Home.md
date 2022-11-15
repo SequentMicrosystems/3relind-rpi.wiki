@@ -1,5 +1,6 @@
 # Three 40A/240V Relays RS485 Daisy-chainable HAT for Raspberry Pi
 ![](https://github.com/SequentMicrosystems/3relind-rpi/blob/main/res/3-rel1.jpg)
+
 This card enables the Raspberry Pi to control heady duty, three phase industrial loads. Plugged into a Raspberry Pi, the card can be controlled from the I2C port using the Command Line, Python or Node-RED drivers. Stand-alone, the card can be installed on a DIN-Rail and controlled though the RS485/MODBUS port from any standard PLC.
 
 Status LEDs show when relays are on or off. A power LED shows when power is applied. A push-button switch permits shutting down the Raspberry Pi without the use of a keyboard and monitor.
