@@ -1,1 +1,1 @@
-![](https://github.com/SequentMicrosystems/3relind-rpi/blob/main/res/Sequent_footer.jpg)
+[![](https://github.com/SequentMicrosystems/3relind-rpi/blob/main/res/Sequent_footer.jpg)](https://sequentmicrosystems.com)
