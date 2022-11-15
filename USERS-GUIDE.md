@@ -1,0 +1,94 @@
+# GENERAL DESCRIPTION
+![](https://github.com/SequentMicrosystems/3relind-rpi/blob/main/res/3-rel1.jpg)
+
+The 3-RELAYS card is an expansion card for Raspberry Pi. The card is compatible with all Raspberry Pi
+versions from Zero to 4. It can switch high power loads up to 40A and 240V. Daisy-chainable to 32 levels,
+it offers a compact and inexpensive solution for adding up to 96 high load relays to your Raspberry Pi
+project.
+The card needs 12V power to operate and it provides the 5V required by Raspberry Pi. Two RS485
+connectors allow the card to be daisy-chained up to 32 cards. The power and RS485 ports use pluggable
+connectors. Status LEDs show when relays are on or off. Another LED blinks when power is applied to
+the board.
+A pushbutton permits the user to issue a command to Raspberry Pi or to shut it down (a script is
+required for the desired application).
+The 3-Relay card can be controlled from any standard PLC, without a Raspberry Pi, using the standard
+MODBUS protocol.
+
+# FEATURES
+* Three Heavy Duty RELAYS with status LEDs and NO contacts
+* Pluggable Connectors, 26-16 AWG wires for 12V power and RS485
+* Daisy-changeable to 32 cards through RS485 port
+* Each relay can switch up to 40A and 240V
+* Heavy duty, 40A/750V terminal block for output contacts
+* RS485/MODBUS Port with TVS protection and dual connectors
+* Reverse polarity power supply protection
+* General purpose pushbutton
+* LED indicators on each relay
+* All mounting hardware included: stand-offs, screws and nuts
+* DIN-Rail ready
+* On-board resettable fuse
+* Software self-test
+* Command Line, Node-RED and Python Drivers
+Due to the large size of the relays, only one card can be stacked on top of the Raspberry Pi. The 3-
+RELAYS card use only the I2C port on the GPIO interface, leaving all the remaining 24 GPIO pins available
+for the user.
+Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port.
+
+# WHAT IS IN YOUR KIT
+1. 3-RELAYS Card for Raspberry Pi
+
+![3rel_top](https://user-images.githubusercontent.com/16224602/202043809-975293e1-6fa8-4113-b1ab-9404857e0209.jpg)
+
+2. Mounting hardware
+
+![Brass_Mount](https://user-images.githubusercontent.com/16224602/202045261-7bedd585-0760-423b-922e-bbec8bc21da0.jpg)
+
+3. Mating connector plugs for power and RS485.
+
+![3rel_plugs](https://user-images.githubusercontent.com/16224602/202044293-6f16bd9c-3506-4ed0-bfad-47bd6ebd258d.jpg)
+
+# QUICK START-UP GUIDE
+1. Plug your 3-RELAYS card on top of your Raspberry Pi and power up the system.
+2. Enable I2C communication on Raspberry Pi using raspi-config.
+3. Install the 3-RELAYS software from github.com:
+  * ```~$ git clone https://github.com/SequentMicrosystems/3relind-rpi.git```
+  * ```~$ cd /home/pi/3relind-rpi```
+  * ```~/3relind-rpi$ sudo make install```
+4. ```~/3relind-rpi$ 3relind```
+The program will respond with a list of available commands.
+
+# WARNING
+
+Using Raspberry Pi to switch high voltage loads can be hazardous to your health! Embark on such a
+project only if you are sure you know what you are doing. The terminal block contacts are covered on
+the top by a plastic guard, but are exposed on the bottom. Never attempt to handle a hot card. Switch
+off all power before touching.
+
+# BOARD LAYOUT
+
+![3rel_layout](https://user-images.githubusercontent.com/16224602/202045786-3063ffb8-8549-4cae-bbbc-0c9766f12b56.jpg)
+
+Your 3-RELAYS card comes with appropriate mounting hardware. Up to 32 3-RELAYS cards can be daisychained
+to one Raspberry Pi or PLC using the RS485 port. Three LEDs indicate the status of their
+respective relay. An LED is lit when the corresponding relay is energized. The General Purpose
+Pushbutton GPB is connected to pin 37 of the Raspberry Pi GPIO connector (GPIO26). In order to use the
+pushbutton you need to write a shell script to accomplish the desired function.
+The relays have NO contacts brought out to the terminal block.
+
+# DIP SWITCH SETTINGS
+A DIP switch is installed on the back of the card.
+
+![3rel_dip_sw](https://user-images.githubusercontent.com/16224602/202046369-6fe45b4e-ac7e-4203-993a-02bd4a75b190.jpg)
+
+The five left-most positions labeled 0-1-2-3-4 are used for selecting the position of the card in the RS485
+daisy-chain. The next two positions (Tx and Rx) route the RS485 port to the Raspberry Pi or to the local
+processor. In the ON position (up), the RS485 is controlled by the Raspberry Pi. Leave the switches off if
+you want to control the card from a PLC using the MODBUS standard.
+The right-most position installs a 120 ohms terminator resistor on the RS485 port. Turn this switch ON
+(up) on the last card in the RS485 chain.
+
+
+
+
+
+
