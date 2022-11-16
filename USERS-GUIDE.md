@@ -94,18 +94,22 @@ The right-most position installs a 120 ohms terminator resistor on the RS485 por
 
 ### THREE-PHASE 25KW HEATER WIRING
 
+![3rel_heat](https://user-images.githubusercontent.com/16224602/202117927-caca8b9d-f978-4a92-9759-1412f5898e4a.jpg)
+
 A single 3-RELAYS card can be used to control a three-phase 25KW heater, either from a Raspberry Pi or
 from a PLC using the MODBUS protocol.
 
-
-
 ### THREE-PHASE 25KW MOTOR WIRING
+
+![3rel_motor](https://user-images.githubusercontent.com/16224602/202118484-11a1791b-dfd4-4952-856a-95ee298dc4a3.jpg)
+
 Usually a high power motor has two separate circuits: the main power and the soft start. The soft start
 circuit is required to prevent the initial in-rush of current. This can be accomplished with two 3-RELAYS
 cards, as shown in the following diagram:
 
-
 ### RS485 DAISY-CHAIN WIRING
+
+![3rel_3load](https://user-images.githubusercontent.com/16224602/202119404-1dc8350a-6b01-468c-bee5-c22ea373cfeb.jpg)
 
 Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port and can control close to 1MW of
 power. This is enough to power 1,000 residential homes in America, probably more in the rest of the
