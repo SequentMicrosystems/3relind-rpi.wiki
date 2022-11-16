@@ -34,15 +34,19 @@ The push-button can be used for other tasks as well, like turning on one or more
 ## CARD LAYOUT
  3-RELAY Card Layout
 
+![3rel_layout](https://user-images.githubusercontent.com/16224602/202045786-3063ffb8-8549-4cae-bbbc-0c9766f12b56.jpg)
+
+
 ## ELECTRICAL SPECIFICATIONS
-Power Supply: 12V/8A pluggable connector with reverse polarity protection
-Contact configuration: SPST-NO
-Contact rating: 40A/277 VAC inductive load, 40A/VAC resistive load,  40A/30DC
-On/off time: 20ms max each
-Maximum operating frequency:
-Electrical endurance: 600 cycles/hour, full load
-Mechanical endurance: 18,000 cycles/hour, no load
-Electrical life: 50,000 operations minim at 40A 277VAC
-Mechanical life: 10,000,000 operations minim, no load
+ * Power Supply: 12V/8A pluggable connector with reverse polarity protection
+ * Contact configuration: SPST-NO
+ * Contact rating: 40A/277 VAC inductive load, 40A/VAC resistive load,  40A/30DC
+ * On/off time: 20ms max each
+ * Maximum operating frequency:
+ * Electrical endurance: 600 cycles/hour, full load
+ * Mechanical endurance: 18,000 cycles/hour, no load
+ * Electrical life: 50,000 operations minim at 40A 277VAC
+ * Mechanical life: 10,000,000 operations minim, no load
+
 MECHANICAL SPECIFICATIONS
 3-RELAY Mechanical Specifications
