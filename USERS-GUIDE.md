@@ -1,4 +1,4 @@
-# GENERAL DESCRIPTION
+### GENERAL DESCRIPTION
 
 ![](https://github.com/SequentMicrosystems/3relind-rpi/blob/main/res/3-rel1.jpg)
 
@@ -15,7 +15,7 @@ required for the desired application).
 The 3-Relay card can be controlled from any standard PLC, without a Raspberry Pi, using the standard
 MODBUS protocol.
 
-# FEATURES
+### FEATURES
 
 * Three Heavy Duty RELAYS with status LEDs and NO contacts
 * Pluggable Connectors, 26-16 AWG wires for 12V power and RS485
@@ -36,7 +36,7 @@ RELAYS card use only the I2C port on the GPIO interface, leaving all the remaini
 for the user.
 Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port.
 
-# WHAT IS IN YOUR KIT
+### WHAT IS IN YOUR KIT
 
 1. 3-RELAYS Card for Raspberry Pi
 
@@ -50,7 +50,7 @@ Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port.
 
 ![3rel_plugs](https://user-images.githubusercontent.com/16224602/202044293-6f16bd9c-3506-4ed0-bfad-47bd6ebd258d.jpg)
 
-# QUICK START-UP GUIDE
+### QUICK START-UP GUIDE
 1. Plug your 3-RELAYS card on top of your Raspberry Pi and power up the system.
 2. Enable I2C communication on Raspberry Pi using raspi-config.
 3. Install the 3-RELAYS software from github.com:
@@ -60,14 +60,14 @@ Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port.
 4. ```~/3relind-rpi$ 3relind```
 The program will respond with a list of available commands.
 
-# WARNING
+### WARNING
 
 Using Raspberry Pi to switch high voltage loads can be hazardous to your health! Embark on such a
 project only if you are sure you know what you are doing. The terminal block contacts are covered on
 the top by a plastic guard, but are exposed on the bottom. Never attempt to handle a hot card. Switch
 off all power before touching.
 
-# BOARD LAYOUT
+### BOARD LAYOUT
 
 ![3rel_layout](https://user-images.githubusercontent.com/16224602/202045786-3063ffb8-8549-4cae-bbbc-0c9766f12b56.jpg)
 
@@ -78,7 +78,7 @@ Pushbutton GPB is connected to pin 37 of the Raspberry Pi GPIO connector (GPIO26
 pushbutton you need to write a shell script to accomplish the desired function.
 The relays have NO contacts brought out to the terminal block.
 
-# DIP SWITCH SETTINGS
+### DIP SWITCH SETTINGS
 
 A DIP switch is installed on the back of the card.
 
@@ -91,26 +91,26 @@ you want to control the card from a PLC using the MODBUS standard.
 The right-most position installs a 120 ohms terminator resistor on the RS485 port. Turn this switch ON
 (up) on the last card in the RS485 chain.
 
-# THREE-PHASE 25KW HEATER WIRING
+### THREE-PHASE 25KW HEATER WIRING
 
 A single 3-RELAYS card can be used to control a three-phase 25KW heater, either from a Raspberry Pi or
 from a PLC using the MODBUS protocol.
 
 
 
-# THREE-PHASE 25KW MOTOR WIRING
+### THREE-PHASE 25KW MOTOR WIRING
 Usually a high power motor has two separate circuits: the main power and the soft start. The soft start
 circuit is required to prevent the initial in-rush of current. This can be accomplished with two 3-RELAYS
 cards, as shown in the following diagram:
 
 
-# RS485 DAISY-CHAIN WIRING
+### RS485 DAISY-CHAIN WIRING
 
 Up to 32 3-RELAYS cards can be daisy-chained on the RS485 port and can control close to 1MW of
 power. This is enough to power 1,000 residential homes in America, probably more in the rest of the
 world.
 
-# POWER REQUIREMENTS
+### POWER REQUIREMENTS
 
 The 3-RELAYS card requires an external +12V/1A power supply. An on-board 12V to 5V controller
 provides up to 2A of power for the Raspberry Pi. No other power supply is needed.
@@ -122,7 +122,7 @@ The connector which powers the 3-RELAYS card can supply up to 4A and is protecte
 resettable fuse. If multiple cards are daisy-chained and powered by the same 12V supply, make sure the
 power supply can provide enough current for all the cards.
 
-# MECHANICAL SPECIFICATIONS
+### MECHANICAL SPECIFICATIONS
 
 ![3rel_mechanical](https://user-images.githubusercontent.com/16224602/202047528-ec32ee8b-4be8-4c26-85f1-8ac21e0b7e50.jpg)
 
@@ -130,7 +130,7 @@ The 3-RELAYS card is compatible with any card manufactured by Sequent Microsyste
 mounted on top of any other card. If multiple cards are stacked, the 3-RELAY card has to be the last one
 on the stack.
 
-# SOFTWARE SETUP
+### SOFTWARE SETUP
 The 3-Relay board occupies the I2C addresses 0x60
 1. Have your Raspberry Pi ready with the latest OS.
 2. Enable I2C communication:
