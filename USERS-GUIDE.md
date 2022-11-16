@@ -31,6 +31,7 @@ MODBUS protocol.
 * On-board resettable fuse
 * Software self-test
 * Command Line, Node-RED and Python Drivers
+
 Due to the large size of the relays, only one card can be stacked on top of the Raspberry Pi. The 3-
 RELAYS card use only the I2C port on the GPIO interface, leaving all the remaining 24 GPIO pins available
 for the user.
