@@ -48,5 +48,7 @@ The push-button can be used for other tasks as well, like turning on one or more
  * Electrical life: 50,000 operations minim at 40A 277VAC
  * Mechanical life: 10,000,000 operations minim, no load
 
-MECHANICAL SPECIFICATIONS
+## MECHANICAL SPECIFICATIONS
 3-RELAY Mechanical Specifications
+
+![3rel_mechanical](https://user-images.githubusercontent.com/16224602/202047528-ec32ee8b-4be8-4c26-85f1-8ac21e0b7e50.jpg)
