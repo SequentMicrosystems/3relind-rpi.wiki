@@ -170,17 +170,18 @@ The 3-Relay board occupies the I2C addresses 0x60
 
 3. Install the 3relind software from github.com:
 ```bash
-~$ git clone https://github.com/SequentMicrosystems/3relind-rpi.git
-~$ cd /home/pi/3relind-rpi
-~/3relind-rpi$ sudo make install
-~/3relind-rpi$ 3relind
+cd
+git clone https://github.com/SequentMicrosystems/3relind-rpi.git
+cd 3relind-rpi
+sudo make install
+3relind
 ```
 The program will respond with a list of available commands.
 Type ```3relind -h``` for online help.
 
 After installing the software, you can update it to the latest version with the commands:
 ```bash
-~$ cd /home/pi/3relind-rpi
-~/3relind-rpi$ git pull
-~/3relind-rpi$ sudo make install
+cd ~/3relind-rpi
+git pull
+sudo make install
 ```
